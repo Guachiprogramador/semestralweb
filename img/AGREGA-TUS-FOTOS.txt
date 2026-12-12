@@ -1,0 +1,4 @@
+Coloca aquí antes.jpg, durante.jpg y despues.jpg. Si usas otro nombre o formato, actualiza observaciones.json.
+file:///C:/Users/mhdez/Downloads/antes.jpg
+file:///C:/Users/mhdez/Downloads/durante.jpg
+file:///C:/Users/mhdez/Downloads/despues.jpg
